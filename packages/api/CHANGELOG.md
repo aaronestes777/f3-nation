@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.20.0](https://github.com/F3-Nation/f3-nation/compare/pkg-api@0.19.1...pkg-api@0.20.0) (2026-12-02)
+
+
+### Features
+
+* **db:** add a CLI that repairs future dates that drifted from their series ([#1915](https://github.com/F3-Nation/f3-nation/issues/1915)) ([722e00f](https://github.com/F3-Nation/f3-nation/commit/722e00f3b138288f2aab70bf14f3d1575c6ecd7f))
+
 ## [0.19.1](https://github.com/F3-Nation/f3-nation/compare/pkg-api@0.19.0...pkg-api@0.19.1) (2026-12-01)
 
 

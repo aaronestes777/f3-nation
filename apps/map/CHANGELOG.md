@@ -1,5 +1,14 @@
 # Changelog
 
+## [7.12.2](https://github.com/F3-Nation/f3-nation/compare/map@7.12.1...map@7.12.2) (2026-12-02)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/api bumped to 0.20.0
+
 ## [7.12.1](https://github.com/F3-Nation/f3-nation/compare/map@7.12.0...map@7.12.1) (2026-12-01)
 
 
